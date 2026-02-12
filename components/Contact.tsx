@@ -18,6 +18,9 @@ export default function Contact() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
+    // Prevent multiple submissions while opening or in error state
+    if (formState !== 'idle') return
+
     // Front-end only validation
     if (formData.name && formData.email && formData.message) {
       // Construct mailto link
@@ -148,7 +151,11 @@ export default function Contact() {
                 type="submit"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="w-full px-6 py-3 bg-primary text-white rounded-lg font-medium hover:bg-primary/90 transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background"
+                disabled={formState !== 'idle'}
+                aria-busy={formState === 'opening'}
+                className={`w-full px-6 py-3 bg-primary text-white rounded-lg font-medium hover:bg-primary/90 transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background ${
+                  formState !== 'idle' ? 'opacity-60 cursor-not-allowed hover:bg-primary' : ''
+                }`}
               >
                 Send Message
               </motion.button>

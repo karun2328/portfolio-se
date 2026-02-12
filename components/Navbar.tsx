@@ -23,16 +23,21 @@ export default function Navbar() {
       const sections = navItems.map(item => item.href.substring(1))
       const scrollPosition = window.scrollY + 100
 
+      let matchedSection: string | '' = ''
+
       for (const section of sections) {
         const element = document.getElementById(section)
         if (element) {
           const { offsetTop, offsetHeight } = element
           if (scrollPosition >= offsetTop && scrollPosition < offsetTop + offsetHeight) {
-            setActiveSection(section)
+            matchedSection = section
             break
           }
         }
       }
+
+      // Clear active section when outside all tracked sections
+      setActiveSection(matchedSection)
     }
 
     window.addEventListener('scroll', handleScroll)
