@@ -15,10 +15,7 @@ export default function Footer() {
           transition={{ duration: 0.6 }}
           className="text-center text-sm text-foreground/60"
         >
-          <p>
-            Built with <span className="font-mono text-primary">Next.js</span> +{' '}
-            <span className="font-mono text-primary">Tailwind</span> • {currentYear}
-          </p>
+          <p>{currentYear}</p>
         </motion.div>
       </div>
     </footer>
