@@ -19,8 +19,8 @@ const education: EducationItem[] = [
     gpa: '3.87/4.00',
   },
   {
-    institution: 'Sasi Institute of Technology and Engineering',
-    degree: 'BTech Computer Science and Engineering',
+    institution: 'SASI Institute of Technology and Engineering, Tadepalligudem, AP, India',
+    degree: 'Bachelors of Technology in Computer Science Engineering',
     graduationDate: 'May 2023',
     gpa: '3.20/4.00',
   },

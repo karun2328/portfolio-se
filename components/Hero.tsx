@@ -1,18 +1,17 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import Link from 'next/link'
 
 const highlightChips = [
-  'FastAPI + PostgreSQL',
-  'AWS + Docker + CI/CD',
-  'Production systems + observability',
+  'React + Next.js + Tailwind',
+  'FastAPI + Node.js + PostgreSQL',
+  'AWS App Runner + CloudFront + CI/CD',
 ]
 
 const impactMetrics = [
-  { label: 'Deployment speed', value: '+40%' },
-  { label: 'Reliability', value: '+30%' },
-  { label: 'False positives', value: '-30%' },
+  { label: 'Production data issues', value: '-40%' },
+  { label: 'Data scale supported', value: 'Millions' },
+  { label: 'Core focus', value: 'Full-Stack' },
 ]
 
 export default function Hero() {
@@ -37,7 +36,7 @@ export default function Hero() {
                 <span className="text-primary">Saride</span>
               </h1>
               <h2 className="text-2xl sm:text-3xl text-foreground/80 font-medium mb-6">
-                Software Engineer (Backend / AI Systems)
+                Full-Stack Software Engineer (Web Platforms)
               </h2>
             </motion.div>
 
@@ -47,8 +46,8 @@ export default function Hero() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-lg text-foreground/70 leading-relaxed max-w-2xl"
             >
-              4+ years experience building backend and full-stack applications with React, FastAPI, PostgreSQL, and AWS. 
-              Improved deployment speed by 40% and reliability by 30% through optimized CI/CD pipelines and observability practices.
+              Full-stack software engineer with 3+ years of experience building and deploying cloud-integrated web applications end-to-end:
+              React and Next.js frontends, FastAPI and Node.js backends, PostgreSQL databases, and AWS production infrastructure.
             </motion.p>
 
             {/* Highlight Chips */}

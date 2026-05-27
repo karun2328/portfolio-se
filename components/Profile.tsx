@@ -20,18 +20,16 @@ export default function Profile() {
           <h2 className="text-4xl font-bold mb-8">Profile</h2>
           <div className="prose prose-invert max-w-none space-y-4 text-foreground/80 leading-relaxed">
             <p>
-              I build backend services in Python, focusing on API design with FastAPI and optimizing 
-              PostgreSQL databases through strategic indexing and filtering for low-latency retrieval.
+              Full-stack software engineer with 3 years of experience delivering cloud-integrated web platforms end-to-end,
+              building React and Next.js interfaces with FastAPI and Node.js services.
             </p>
             <p>
-              I implement comprehensive observability practices including structured logging, metrics 
-              collection, and monitoring to ensure system reliability and performance. My deployments 
-              are containerized and run on AWS infrastructure, leveraging CI/CD pipelines for efficient 
-              and reliable releases.
+              I design PostgreSQL schemas with indexing and query optimization, build ETL workflows with data quality validation,
+              and deploy production applications on AWS using S3, App Runner, CloudFront, RDS, EventBridge, and SES.
             </p>
             <p>
-              I approach engineering with a focus on clean architecture, maintainable code, and 
-              production-ready systems that scale.
+              I focus on reliable delivery through Docker-based CI/CD, modern UI/UX practices, and observability tooling
+              including OpenTelemetry, Prometheus, and Grafana.
             </p>
           </div>
         </motion.div>

@@ -12,39 +12,39 @@ interface SkillGroup {
 const skillGroups: SkillGroup[] = [
   {
     category: 'Programming Languages',
-    skills: ['Python', 'JavaScript', 'TypeScript', 'Java', 'C++', 'SQL'],
+    skills: ['Python', 'JavaScript (ES6+)', 'TypeScript', 'SQL'],
   },
   {
     category: 'Backend & APIs',
-    skills: ['FastAPI', 'Flask', 'REST APIs', 'GraphQL', 'Node.js', 'Express.js'],
+    skills: ['FastAPI', 'Flask', 'Node.js', 'REST API Design', 'WebSockets', 'JWT/OAuth2'],
   },
   {
     category: 'Frontend Development',
-    skills: ['React', 'Next.js', 'HTML5', 'CSS3', 'TailwindCSS', 'Redux'],
+    skills: ['React.js', 'Next.js', 'HTML5', 'CSS3', 'Tailwind CSS', 'Responsive UI Components'],
   },
   {
     category: 'Databases',
-    skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'Database Design', 'Query Optimization'],
+    skills: ['PostgreSQL', 'MySQL', 'Firebase', 'Redis', 'Indexing & Query Optimization', 'Schema Migrations'],
   },
   {
     category: 'Cloud & DevOps',
-    skills: ['AWS', 'Docker', 'Kubernetes', 'CI/CD', 'Git', 'Linux'],
+    skills: ['AWS (S3, App Runner, CloudFront, RDS, EventBridge, SES)', 'EC2', 'Lambda', 'Docker', 'CI/CD', 'GitHub Actions'],
   },
   {
     category: 'Testing & Reliability',
-    skills: ['Unit Testing', 'Integration Testing', 'Pytest', 'Jest', 'Test Automation'],
+    skills: ['Automated Testing', 'Selenium', 'QA Processes', 'Production Deployment Workflows', 'Linux', 'Agile'],
   },
   {
     category: 'AI & Data Tools',
-    skills: ['Machine Learning', 'Data Processing', 'Pandas', 'NumPy'],
+    skills: ['Prompt Engineering', 'GPT-based Automation', 'Pandas', 'Cursor AI', 'OpenTelemetry', 'Prometheus/Grafana'],
   },
   {
     category: 'UI/UX & Tools',
-    skills: ['Figma', 'Postman', 'VS Code', 'JIRA', 'Confluence'],
+    skills: ['Figma (Wireframes & Prototyping)', 'Leaflet.js', 'Interactive Maps', 'Data Visualization', 'Postman'],
   },
   {
     category: 'Systems & Other',
-    skills: ['System Design', 'Microservices', 'Observability', 'Logging', 'Monitoring', 'Performance Optimization'],
+    skills: ['Microservices Architecture', 'Async Systems', 'ETL Pipeline Design', 'Data Quality Validation', 'Observability', 'Terraform (Familiar)'],
   },
 ]
 

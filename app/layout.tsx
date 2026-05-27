@@ -16,8 +16,8 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Purna Satya Karun Saride | Software Engineer',
-  description: 'Software Engineer specializing in Backend Systems, AI Systems, and Full-Stack Development',
+  title: 'Purna Satya Karun Saride | Full-Stack Software Engineer',
+  description: 'Full-Stack Software Engineer building cloud-integrated web platforms with React, Next.js, FastAPI, Node.js, PostgreSQL, and AWS.',
 }
 
 export default function RootLayout({

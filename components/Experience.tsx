@@ -17,30 +17,18 @@ interface ExperienceItem {
 const experiences: ExperienceItem[] = [
   {
     company: 'Saatvik Advisors',
-    role: 'Software Engineer (AI Systems)',
-    location: 'Remote',
-    startDate: 'Aug 2025',
-    endDate: 'Dec 2025',
-    bullets: [
-      'Developed AI-powered systems and applications',
-      'Implemented machine learning pipelines and model integration',
-      'Optimized AI system performance and reliability',
-    ],
-    tags: ['Python', 'FastAPI', 'AI/ML', 'PostgreSQL', 'AWS'],
-  },
-  {
-    company: 'Saatvik Advisors',
-    role: 'Software Engineer (Backend Systems)',
+    role: 'Senior Full-Stack Engineer',
     location: 'Remote',
     startDate: 'May 2025',
-    endDate: 'Aug 2025',
+    endDate: 'Dec 2025',
     bullets: [
-      'Built scalable backend services using FastAPI and Python',
-      'Designed and optimized PostgreSQL database schemas and queries',
-      'Implemented RESTful APIs with focus on performance and reliability',
-      'Set up monitoring and observability for production systems',
+      'Built and owned an internal network data platform and monitoring dashboard with a React/Next.js frontend and FastAPI backend for real-time TCP/IP and OSI Layer 3 telemetry.',
+      'Deployed the platform on AWS using S3, App Runner, CloudFront, RDS PostgreSQL, EventBridge, and SES for anomaly alerts and automated workflows.',
+      'Designed PostgreSQL schemas for high-volume telemetry with indexing and query optimization for fast dashboard queries across millions of records.',
+      'Built interactive dashboards with React, Tailwind CSS, and Leaflet.js including live charts, filterable tables, and drill-down interfaces.',
+      'Maintained Docker and GitHub Actions CI/CD pipelines with automated testing and zero-downtime deployments.',
     ],
-    tags: ['Python', 'FastAPI', 'PostgreSQL', 'AWS', 'Docker', 'Observability'],
+    tags: ['React', 'Next.js', 'FastAPI', 'PostgreSQL', 'AWS', 'Leaflet.js', 'Docker', 'GitHub Actions'],
   },
   {
     company: 'UPSELL LLC',
@@ -63,12 +51,13 @@ const experiences: ExperienceItem[] = [
     startDate: 'Feb 2021',
     endDate: 'Dec 2023',
     bullets: [
-      'Developed and maintained backend services and APIs',
-      'Worked on database design and optimization',
-      'Implemented CI/CD pipelines for automated deployments',
-      'Collaborated with cross-functional teams on product development',
+      'Built full-stack web applications with React frontends and Python/Node.js backends, including REST APIs and PostgreSQL schemas with indexing and optimization.',
+      'Developed ETL pipelines and data transformation workflows with data quality checks, schema validation, and anomaly detection that reduced production data issues by 40%.',
+      'Built responsive frontend dashboards and visualization interfaces with filterable tables and real-time updating views.',
+      'Implemented JWT-based authentication, role-based access control, and secure session management across multiple applications.',
+      'Collaborated with cross-functional teams, contributed UI components, code reviews, and technical documentation.',
     ],
-    tags: ['Python', 'FastAPI', 'PostgreSQL', 'AWS', 'Docker', 'CI/CD'],
+    tags: ['React', 'Node.js', 'Python', 'PostgreSQL', 'ETL', 'AWS EC2', 'Docker', 'CI/CD'],
   },
 ]
 
